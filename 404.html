@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>찾는 페이지가 없어요 — 꼬마별</title>
+<!-- 어느 깊이의 주소에서도 뜨므로 바깥 파일을 부르지 않는다 -->
+<style>
+body{margin:0;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;box-sizing:border-box;background:#FDF6ED;color:#6B4F35;font:18px/1.5 "Apple SD Gothic Neo","Noto Sans KR",sans-serif;text-align:center;word-break:keep-all}
+svg{width:96px;height:auto}h1{margin:0;font-size:26px}p{margin:0}
+a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:18px;background:#FF7A59;color:#47311F;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFD15C" stroke="#FFD15C" stroke-width="2.4" stroke-linejoin="round" d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>
+<h1>찾는 페이지가 없어요</h1>
+<p>주소가 바뀌었거나 지워진 페이지예요.</p>
+<a id="home" href="/">꼬마별 첫 화면으로</a>
+<script>
+// 도메인을 붙이기 전에는 /lilstarlog-brand/ 아래에서 열린다
+if (location.hostname.endsWith('.github.io')) document.getElementById('home').href = '/' + location.pathname.split('/')[1] + '/';
+</script>
+</body>
+</html>

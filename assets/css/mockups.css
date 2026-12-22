@@ -1,0 +1,87 @@
+/* 휴대폰 목업(.phone 안)의 움직임. 디자인 시안에서 그대로 옮겼다.
+   화면에 40% 넘게 보일 때만 main.js가 .dc-play를 붙여 처음부터 재생한다. */
+@keyframes ktA0{0%,5.36%{font-size:0}5.45%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA1{0%,6.05%{font-size:0}6.14%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA2{0%,6.73%{font-size:0}6.82%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA3{0%,7.41%{font-size:0}7.50%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA4{0%,8.09%{font-size:0}8.18%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA5{0%,8.77%{font-size:0}8.86%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA6{0%,9.45%{font-size:0}9.55%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA7{0%,10.14%{font-size:0}10.23%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA8{0%,10.82%{font-size:0}10.91%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA9{0%,11.50%{font-size:0}11.59%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA10{0%,12.18%{font-size:0}12.27%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktA11{0%,12.86%{font-size:0}12.95%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB0{0%,15.82%{font-size:0}15.91%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB1{0%,16.50%{font-size:0}16.59%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB2{0%,17.18%{font-size:0}17.27%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB3{0%,17.86%{font-size:0}17.95%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB4{0%,18.55%{font-size:0}18.64%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB5{0%,19.23%{font-size:0}19.32%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB6{0%,19.91%{font-size:0}20.00%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB7{0%,20.59%{font-size:0}20.68%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB8{0%,21.27%{font-size:0}21.36%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB9{0%,21.95%{font-size:0}22.05%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB10{0%,22.64%{font-size:0}22.73%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB11{0%,23.32%{font-size:0}23.41%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB12{0%,24.00%{font-size:0}24.09%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB13{0%,24.68%{font-size:0}24.77%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB14{0%,25.36%{font-size:0}25.45%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB15{0%,26.05%{font-size:0}26.14%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktB16{0%,26.73%{font-size:0}26.82%,98.18%{font-size:10px}98.27%,100%{font-size:0}}
+@keyframes ktC1{0%,15.82%{opacity:1}15.91%,98.18%{opacity:0}98.27%,100%{opacity:1}}
+@keyframes ktC2{0%,15.82%{opacity:0}15.91%,98.18%{opacity:1}98.27%,100%{opacity:0}}
+@keyframes ktPh{0%,5.00%{opacity:1}5.45%,98.18%{opacity:0}100%{opacity:1}}
+@keyframes ktCaret{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes ktUp{0%,31.59%{transform:scale(1);background:#FF7A59}32.95%{transform:scale(0.95);background:#E0603F}34.77%,100%{transform:scale(1);background:#FF7A59}}
+@keyframes ktS1{0%,35.68%{transform:none}39.32%,95.45%{transform:translateX(-30%)}95.55%,100%{transform:none}}
+@keyframes ktS2{0%,35.68%{opacity:1;transform:translateX(105%)}39.32%,95.45%{opacity:1;transform:none}99.09%,100%{opacity:0;transform:none}}
+@keyframes ktHeart{0%,47.50%{background:#FFFBF5;border-color:#E5D6C3;color:#4A3828;transform:scale(1)}48.86%{background:#FFE0E6;border-color:#F28CA0;color:#D2475F;transform:scale(1.2)}50.68%,95.45%{background:#FFE0E6;border-color:#F28CA0;color:#D2475F;transform:scale(1)}98.18%,100%{background:#FFFBF5;border-color:#E5D6C3;color:#4A3828;transform:scale(1)}}
+@keyframes ktN0{0%,48.41%{opacity:1}48.86%,97.27%{opacity:0}98.18%,100%{opacity:1}}
+@keyframes ktN1{0%,48.41%{opacity:0}48.86%,97.27%{opacity:1}98.18%,100%{opacity:0}}
+@keyframes ktFly{0%,47.50%{opacity:0;transform:translateY(0) scale(0.6)}49.32%{opacity:1}56.59%,100%{opacity:0;transform:translateY(-46px) scale(1.2)}}
+@keyframes ktCm{0%,55.68%{opacity:0;transform:translateY(12px)}58.86%,95.45%{opacity:1;transform:none}98.18%,100%{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){.kt-anim *{animation:none!important}.kt-anim .kt-s2,.kt-anim .kt-cm{opacity:1!important;transform:none!important}}
+@keyframes keChip{0%,17.22%{background:#FFFBF5;color:#6B4F35;border-color:#E5D6C3;transform:scale(1)}18.89%{background:#FF7A59;color:#FFFFFF;border-color:#FF7A59;transform:scale(0.9)}21.11%,92.22%{background:#FF7A59;color:#FFFFFF;border-color:#FF7A59;transform:scale(1)}95.56%,100%{background:#FFFBF5;color:#6B4F35;border-color:#E5D6C3;transform:scale(1)}}
+@keyframes keSweep{0%,22.22%{transform:translateX(-120%);opacity:0}22.78%{opacity:1}34.44%{transform:translateX(120%);opacity:1}35.00%,100%{transform:translateX(120%);opacity:0}}
+@keyframes keShow{0%,27.78%{opacity:0}36.67%,92.22%{opacity:1}97.78%,100%{opacity:0}}
+@keyframes keToast{0%,37.78%{opacity:0;transform:translate(-50%,8px)}41.11%,73.33%{opacity:1;transform:translate(-50%,0)}76.67%,100%{opacity:0;transform:translate(-50%,8px)}}
+@keyframes keDone{0%,80.56%{transform:scale(1);background:#FF7A59}82.22%{transform:scale(0.94);background:#E0603F}84.44%,100%{transform:scale(1);background:#FF7A59}}
+@media (prefers-reduced-motion:reduce){.ke-anim *{animation:none!important}.ke-anim .ke-gone{opacity:1!important}}
+.kb-anim *,.ke-anim *,.kc-anim *,.kt-anim *{animation-play-state:paused!important}
+.kb-anim.dc-play *,.ke-anim.dc-play *,.kc-anim.dc-play *,.kt-anim.dc-play *{animation-play-state:running!important}
+@keyframes kcJ1{0%,10.00%{transform:scaleX(0);opacity:0}10.63%{opacity:1}15.62%,91.25%{transform:scaleX(1);opacity:1}96.25%,100%{transform:scaleX(1);opacity:0}}
+@keyframes kcJ2{0%,15.62%{transform:scaleX(0);opacity:0}16.25%{opacity:1}21.25%,91.25%{transform:scaleX(1);opacity:1}96.25%,100%{transform:scaleX(1);opacity:0}}
+@keyframes kcS{0%,23.75%{transform:scaleX(0);opacity:0}24.38%{opacity:1}29.38%,91.25%{transform:scaleX(1);opacity:1}96.25%,100%{transform:scaleX(1);opacity:0}}
+@keyframes kcG{0%,31.25%{transform:scaleX(0);opacity:0}31.87%{opacity:1}36.88%,91.25%{transform:scaleX(1);opacity:1}96.25%,100%{transform:scaleX(1);opacity:0}}
+@keyframes kc5{0%,40.00%{transform:scale(0);opacity:0}42.50%{transform:scale(1.25);opacity:1}44.38%,91.25%{transform:scale(1);opacity:1}96.25%,100%{transform:scale(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.kc-anim *{animation:none!important}}
+@keyframes kbT0{0%,7.90%{font-size:0}8.00%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT1{0%,9.10%{font-size:0}9.20%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT2{0%,10.30%{font-size:0}10.40%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT3{0%,11.50%{font-size:0}11.60%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT4{0%,12.70%{font-size:0}12.80%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT5{0%,13.90%{font-size:0}14.00%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT6{0%,15.10%{font-size:0}15.20%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT7{0%,16.30%{font-size:0}16.40%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT8{0%,17.50%{font-size:0}17.60%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT9{0%,18.70%{font-size:0}18.80%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT10{0%,19.90%{font-size:0}20.00%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT11{0%,21.10%{font-size:0}21.20%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT12{0%,22.30%{font-size:0}22.40%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT13{0%,23.50%{font-size:0}23.60%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT14{0%,24.70%{font-size:0}24.80%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT15{0%,25.90%{font-size:0}26.00%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbT16{0%,27.10%{font-size:0}27.20%,97.00%{font-size:11px}97.10%,100%{font-size:0}}
+@keyframes kbPh{0%,7.50%{opacity:1}8.00%,97.00%{opacity:0}100%{opacity:1}}
+@keyframes kbCaret{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes kbBtn{0%,31.90%{transform:scale(1);background:#FF7A59}33.40%{transform:scale(0.86);background:#E0603F}35.40%,100%{transform:scale(1);background:#FF7A59}}
+@keyframes kbA{0%,35.40%{opacity:1;transform:none}38.90%,94.00%{opacity:0;transform:translateY(-8px)}98.00%,100%{opacity:1;transform:none}}
+@keyframes kbB{0%,35.90%{opacity:0;transform:translateY(10px)}39.40%,94.00%{opacity:1;transform:none}97.00%,100%{opacity:0;transform:translateY(10px)}}
+@keyframes kbG0{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@keyframes kbG1{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@keyframes kbG2{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@keyframes kbG3{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@keyframes kbG4{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@keyframes kbG5{0%,39.40%{opacity:0;transform:scale(0.7)}41.90%,94.00%{opacity:1;transform:scale(1)}97.00%,100%{opacity:0;transform:scale(0.7)}}
+@media (prefers-reduced-motion:reduce){.kb-anim *{animation:none!important}.kb-anim .kb-B,.kb-anim .kb-g{opacity:1!important}.kb-anim .kb-typed span{font-size:11px!important}.kb-anim .kb-A,.kb-anim .kb-ph{opacity:0!important}}
