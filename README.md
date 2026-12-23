@@ -16,6 +16,8 @@ python3 -m http.server 8080   # http://localhost:8080
 | `assets/css/style.css` | 레이아웃, 화면 구간, 색 |
 | `assets/css/mockups.css` | 목업 안의 움직임(키프레임) |
 | `assets/js/main.js` | 출시 알림 폼, 떠 있는 단추, 목업 재생 |
+| `account-deletion/index.html` · `account-deletion/en/index.html` | 계정 삭제 안내(한국어 · 영어). Google Play Console의 "계정 삭제 URL"에 적는 주소라 옮기거나 지우지 않는다 |
+| `assets/css/doc.css` | 안내 페이지의 글 · 순서 · 표 |
 | `404.html` · `robots.txt` · `sitemap.xml` · `og.png` | 없는 주소, 검색, 공유 미리보기 |
 
 ## 화면 구간
@@ -35,6 +37,13 @@ python3 -m http.server 8080   # http://localhost:8080
 ## 출시 알림 폼
 
 `assets/js/main.js`의 `NOTIFY_ENDPOINT`가 비어 있으면 메일 앱을 열어 신청을 보낸다. 받을 주소를 넣으면 `{ "contact": "…" }`를 JSON으로 POST하고, 2xx일 때만 "신청했어요"를 띄운다. 주소를 넣을 때는 폼 옆에 개인정보 수집 · 이용 안내(항목 · 목적 · 보관 기간)와 동의도 같이 넣는다.
+
+## 계정 삭제 안내
+
+앱을 지운 사람도 계정과 데이터를 지워 달라고 할 수 있게 하는 쪽이다(Google Play 계정 삭제 요건). 자바스크립트를 쓰지 않는다.
+
+- 글의 원천은 서버의 개인정보 처리방침(`server/legal/kr/ko/privacy.md` 1 · 6 · 7조)과 앱의 탈퇴 화면(설정 › 계정 › 내 정보 · 로그인 › 탈퇴하기)이다. 그쪽의 기간이나 메뉴 이름이 바뀌면 두 언어를 같이 고치고 맨 아래 날짜도 바꾼다.
+- 앱 이름과 개발자 이름은 Google Play 등록 정보와 같아야 한다.
 
 ## 배포와 도메인
 
